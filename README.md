@@ -16,7 +16,7 @@
 
 > **更新日志**（每分类仅保留最新一条·完整历史见 git log）
 >
-- **Coding**（2026.11.28）（字节·方舟 官方横幅新增 GLM-5.4 → Lite/Pro models 补 GLM-5.4（价格区仍「价格查询中」未改价）·CommandCode GOAT 卡明列「$100 可用于 Ling 3.1 Flash」而 models 缺该款 → 补入·xKiro 目录口径 60→82 款、免费 26→38 款（六档价格与 Custom $250 起、$75/$300/$1,500 月用量未变·2★ 用户拍板不动·理由按新口径更新）·智谱AI/z.ai/移动云/阶跃星辰/Ollama/AtomCode/OpenDesign 官方页经核对无变化）
+- **Coding**（2026.11.29）（CommandCode 新增云端访问按秒计费$0.10/小时（四档 note 补记）·OpenCode Go note 补 Decisions/Embeddings 端点标价·智谱AI/z.ai/阶跃星辰/Ollama/AtomCode/WM AI/OpenDesign 官方页经核对价格/额度/模型均无变化）
 - **Token**（2026.11.28）（腾讯·Token/阿里·Token Plan/OpenCode Go/天翼云·Token/Alaya Code/TaoToken/超算互联网·Token（SCNet）/小米·MiMo 官方页经核对无变化）
 - **Video**（2026.11.28）（快手可灵/Vidu/腾讯混元/通义万相/OpenArt/海螺AI/即梦 官方页经核对无变化·抓取失败 pai.video/RunningHub）
 - **Image**（2026.11.28）（堆友证据仅为首页导航与模板文案·无价位额度信息未改动·RunningHub 登录墙无证据·Midjourney/通义万相/OpenArt/Liblib AI 官方页经核对无变化）
