@@ -18,7 +18,7 @@
 >
 - **Coding**（2026.11.29）（CommandCode 新增云端访问按秒计费$0.10/小时（四档 note 补记）·OpenCode Go note 补 Decisions/Embeddings 端点标价·智谱AI/z.ai/阶跃星辰/Ollama/AtomCode/WM AI/OpenDesign 官方页经核对价格/额度/模型均无变化）
 - **Token**（2026.11.29）（小米·MiMo 个人版四档 ¥39/99/329/659·首月 34/87/289/579·88 折·Credits 492/1320/4560/9840亿·Claw 加购 ¥233.80/年 与本地一致（团队版 Tab 仍无价格表待复查）·OpenCode Go 文本变化仅客户端兼容清单与免费档说明，$10/$40/每席$20 及 Gemini-4-Argon 五折、Decision/Embedding 价表均未变，套餐数据无改动）
-- **Video**（2026.11.28）（快手可灵/Vidu/腾讯混元/通义万相/OpenArt/海螺AI/即梦 官方页经核对无变化·抓取失败 pai.video/RunningHub）
+- **Video**（2026.11.29）（即梦官方页只渲染折扣横幅与工作室入口、各档价格积分均未加载，档位数值未改动，watch 复核维持4星并把「标准档跑30秒长片排队失败」写进卡片（即梦变更但无档位数据·Image 同步需下一轮核对）·pai.video 登录墙·仅搜到线索无证据未改动·RunningHub 抓取失败、兜底只有单条工作流实测成本无档位价未改动）
 - **Image**（2026.11.28）（堆友证据仅为首页导航与模板文案·无价位额度信息未改动·RunningHub 登录墙无证据·Midjourney/通义万相/OpenArt/Liblib AI 官方页经核对无变化）
 - **Audio**（2026.11.28）（Suno/Ace Studio/Udio 官方页经核对无变化·抓取失败 海螺AI）
 - 其他：中转站 2026.08.15（THINK-AI已下架·仅保留幻境MirageAI·幻境充值链接更新）·已下架归档 2026.08.19（新增无问芯穹/天翼云/百度千帆经典CodingPlan）·价格对比 2026.07.06 新增
