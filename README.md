@@ -17,7 +17,7 @@
 > **更新日志**（每分类仅保留最新一条·完整历史见 git log）
 >
 - **Coding**（2026.11.30）（智谱AI/z.ai/Kimi/阶跃星辰/Ollama/AtomCode/WM AI 七平台内容指纹变化但逐项核对价格档位额度模型均无实质变化·无改动）
-- **Token**（2026.11.29）（小米·MiMo 个人版四档 ¥39/99/329/659·首月 34/87/289/579·88 折·Credits 492/1320/4560/9840亿·Claw 加购 ¥233.80/年 与本地一致（团队版 Tab 仍无价格表待复查）·OpenCode Go 文本变化仅客户端兼容清单与免费档说明，$10/$40/每席$20 及 Gemini-4-Argon 五折、Decision/Embedding 价表均未变，套餐数据无改动）
+- **Token**（2026.11.30）（腾讯·Token/阿里·Token Plan/小米·MiMo/OpenCode Go/天翼云·Token/Alaya Code/TaoToken/超算互联网·Token（SCNet） 官方页经核对无变化）
 - **Video**（2026.11.29）（即梦官方页只渲染折扣横幅与工作室入口、各档价格积分均未加载，档位数值未改动，watch 复核维持4星并把「标准档跑30秒长片排队失败」写进卡片（即梦变更但无档位数据·Image 同步需下一轮核对）·pai.video 登录墙·仅搜到线索无证据未改动·RunningHub 抓取失败、兜底只有单条工作流实测成本无档位价未改动）
 - **Image**（2026.11.29）（Midjourney/通义万相/堆友/OpenArt/Liblib AI 官方页经核对无变化·抓取失败 RunningHub）
 - **Audio**（2026.11.29）（Suno/Ace Studio 官方页经核对无变化·抓取失败 Udio/海螺AI）
