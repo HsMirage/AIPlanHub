@@ -18,7 +18,7 @@
 >
 - **Coding**（2026.11.30）（智谱AI/z.ai/Kimi/阶跃星辰/Ollama/AtomCode/WM AI 七平台内容指纹变化但逐项核对价格档位额度模型均无实质变化·无改动）
 - **Token**（2026.11.30）（腾讯·Token/阿里·Token Plan/小米·MiMo/OpenCode Go/天翼云·Token/Alaya Code/TaoToken/超算互联网·Token（SCNet） 官方页经核对无变化）
-- **Video**（2026.11.29）（即梦官方页只渲染折扣横幅与工作室入口、各档价格积分均未加载，档位数值未改动，watch 复核维持4星并把「标准档跑30秒长片排队失败」写进卡片（即梦变更但无档位数据·Image 同步需下一轮核对）·pai.video 登录墙·仅搜到线索无证据未改动·RunningHub 抓取失败、兜底只有单条工作流实测成本无档位价未改动）
+- **Video**（2026.11.30）（Vidu/腾讯混元/通义万相/OpenArt/快手可灵/海螺AI/即梦 官方页经核对无变化·抓取失败 pai.video/RunningHub）
 - **Image**（2026.11.29）（Midjourney/通义万相/堆友/OpenArt/Liblib AI 官方页经核对无变化·抓取失败 RunningHub）
 - **Audio**（2026.11.29）（Suno/Ace Studio 官方页经核对无变化·抓取失败 Udio/海螺AI）
 - 其他：中转站 2026.08.15（THINK-AI已下架·仅保留幻境MirageAI·幻境充值链接更新）·已下架归档 2026.08.19（新增无问芯穹/天翼云/百度千帆经典CodingPlan）·价格对比 2026.07.06 新增
