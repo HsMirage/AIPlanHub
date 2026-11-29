@@ -16,7 +16,7 @@
 
 > **更新日志**（每分类仅保留最新一条·完整历史见 git log）
 >
-- **Coding**（2026.11.29）（CommandCode 新增云端访问按秒计费$0.10/小时（四档 note 补记）·OpenCode Go note 补 Decisions/Embeddings 端点标价·智谱AI/z.ai/阶跃星辰/Ollama/AtomCode/WM AI/OpenDesign 官方页经核对价格/额度/模型均无变化）
+- **Coding**（2026.11.30）（智谱AI/z.ai/Kimi/阶跃星辰/Ollama/AtomCode/WM AI 七平台内容指纹变化但逐项核对价格档位额度模型均无实质变化·无改动）
 - **Token**（2026.11.29）（小米·MiMo 个人版四档 ¥39/99/329/659·首月 34/87/289/579·88 折·Credits 492/1320/4560/9840亿·Claw 加购 ¥233.80/年 与本地一致（团队版 Tab 仍无价格表待复查）·OpenCode Go 文本变化仅客户端兼容清单与免费档说明，$10/$40/每席$20 及 Gemini-4-Argon 五折、Decision/Embedding 价表均未变，套餐数据无改动）
 - **Video**（2026.11.29）（即梦官方页只渲染折扣横幅与工作室入口、各档价格积分均未加载，档位数值未改动，watch 复核维持4星并把「标准档跑30秒长片排队失败」写进卡片（即梦变更但无档位数据·Image 同步需下一轮核对）·pai.video 登录墙·仅搜到线索无证据未改动·RunningHub 抓取失败、兜底只有单条工作流实测成本无档位价未改动）
 - **Image**（2026.11.29）（Midjourney/通义万相/堆友/OpenArt/Liblib AI 官方页经核对无变化·抓取失败 RunningHub）
@@ -118,8 +118,8 @@ https://ai.hsnb.fun/aiplanhub
 | xKiro | Ultra | $100 | $80 | 周额度 $700 | [开通](https://xkiro.com/ref/5GDYTQU) |
 | xKiro | Power | $200 | $160 | 周额度 $1,400 | [开通](https://xkiro.com/ref/5GDYTQU) |
 | xKiro | Custom | $250 起 | — | 月额度自选 $250-$1,000 | [开通](https://xkiro.com/ref/5GDYTQU) |
-| ChatGPT | Plus | ¥26.6 | — | — | [开通](https://pay.ldxp.cn/shop/mirageai) |
-| ChatGPT | Team | ¥28.8 | — | — | [开通](https://pay.ldxp.cn/shop/mirageai) |
+| ChatGPT | Plus | ¥26.6 | — | — | [开通](https://wzyp.cn/shop/mirage) |
+| ChatGPT | Team | ¥28.8 | — | — | [开通](https://wzyp.cn/shop/mirage) |
 | 商汤SenseNova | Free · 公测 | 免费 | — | 60,000积分/5h | [开通](https://www.sensenova.cn/token-plan) |
 | 稳明光语纪 | Lite | ¥45 | — | — | [开通](https://wenming7.cn/sales?ref=DCRTY9PM) |
 
@@ -231,7 +231,7 @@ https://ai.hsnb.fun/aiplanhub
 | 方舟 Agent Plan | Small | ¥40 | — | 20,000 AFP/月 | [开通](https://www.volcengine.com/docs/82379/2366394?lang=zh) |
 | OpenCode Go | Go | $10 | — | $12/5h $30/周 $60/月·29款模型含 GPT-6-Luna/MiMo-V2.6-Flash/Gemini 4 Argon（10.19：Gemini 4 Argon 限时2x——Go档月额度 $60·请求数 440/1,080/2,120·Step 5 Preview 4倍限时 $60·模型 32→29款：Kimi-K2.6/MiniMax-M2.7/Grok-4.6 移除）·LongCat 2.5 Preview Free + Beam Free + MiniMax M3.1 Flash Free 三款限时免费·Step 5 Preview 已转付费·Space Bunny 10.20 已下架·DS-V4.1-Flash 月额度 $80·⚠️Muse Spark 1.2/1.3 国内不可调用 | [Go \| OpenCode](https://opencode.ai/go?ref=V156X2ZH2S) |
 | OpenCode Go | Go Plus | $40 | — | 10.03新增·同29款模型目录（⭐10.20：Space Bunny 移除·新增 MiniMax M3.1 Flash Free 限时免费）各模型月额度更高（Kimi K3 $60·DS-V4.1-Flash $160·GLM-5.3-Flash $180·MiniMax M3 $180）·10.19：Gemini 4 Argon 限时2x——Go Plus 档 $240·请求数 1,760/4,320/8,480·Step 5 Preview $240 | [Go Plus \| OpenCode](https://opencode.ai/go?ref=V156X2ZH2S) |
-| ChatGPT | Token | ¥28.8 | — | 100 刀·暂时售罄 | [开通](https://pay.ldxp.cn/shop/mirageai) |
+| ChatGPT | Token | ¥28.8 | — | 100 刀·暂时售罄 | [开通](https://wzyp.cn/shop/mirage) |
 | 腾讯·Token | Standard | ¥99 | — | 1,980积分/月 | [开通](https://curl.qcloud.com/1Uogyigq) |
 | 阿里·Token Plan | 用量包 | ¥100 | — | 20,000 Credits/个·需有效订阅·最多5个 | [开通](https://common-buy.aliyun.com/token-plan) |
 | 阿里·Token Plan | Essential | ¥79 | — | 原价¥120·限时25,500 Credits/月·2.25x Lite | [开通](https://common-buy.aliyun.com/token-plan) |

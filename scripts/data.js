@@ -1,5 +1,5 @@
 // ===== Plans Data =====
-// Last Updated: 2026.11.29（CommandCode 新增云端访问按秒计费$0.10/小时（四档 note 补记）·OpenCode Go note 补 Decisions/Embeddings 端点标价·智谱AI/z.ai/阶跃星辰/Ollama/AtomCode/WM AI/OpenDesign 官方页经核对价格/额度/模型均无变化）
+// Last Updated: 2026.11.30（智谱AI/z.ai/Kimi/阶跃星辰/Ollama/AtomCode/WM AI 七平台内容指纹变化但逐项核对价格档位额度模型均无实质变化·无改动）
 // 前次：2026.10.22（Ollama 云模型 20→21 款（新增 MiniMax-M3.1-Flash $0.15/$0.015/$0.60）·OpenCode Go Step 5 Preview 月额度回落 Go $60→$15、Go Plus $240→$60（4 倍限时结束）·CommandCode GOAT 按模型分配刷新（DS-V4.1-Flash/GLM-5.3-Flash 各 $80）·智谱AI/z.ai/快手 StreamLake 官方页经核对无价格变化·字节·方舟价格区渲染为「价格查询中」无证据·OpenDesign 抓取不稳定保留基线·MiMo 归 Token 巡检）
 // 前次：2026.10.21（智谱AI/z.ai/xKiro 官方页经核对无数据变化·OpenCode Go 文档29款与本地37款仍不符待API复核·讯飞星辰订阅页未渲染套餐卡无证据·MiMo（小米）V2.5/V2.5-Pro 已于10.21 10:00 正式下线（Token 数据归 Token 巡检））
 // 前次：2026.10.20（Coding cron·CDP 批量抓取 28 监控条目（26 成功·Charm Hyper/xKiro 页面失败已用 /v1/models API 权威源替代）+4 个 API 权威源 curl 多轮一致·4 平台发生变化——①OpenCode Go：模型目录 37→37 但有实质变动——⚠️Space Bunny 从目录移除（10.07 转付费后仅存活 13 天即下架）·新增 MiniMax M3.1 Flash Free（限时免费·∞额度）·限时免费从 2 款增至 3 款（LongCat 2.5 Preview Free / Beam Free / MiniMax M3.1 Flash Free）·docs v2 console 模型列表与 API 完全一致·价格 $10/$40·5h $12/周 $30/月 $60 限额结构不变 ②Charm Hyper：模型目录 22→23 款（/v1/models API 四次一致）——Gemma4-26B 更名 Gemma-4-26B-A4B-IT·新增 DeepSeek-V4.1-Flash-1017（DS-V4.1-Flash 的 10.17 快照版）·套餐结构/价格/积分不变 ③CommandCode：⚠️新增两个套餐档位（pricing 页两次独立抓取一致 5,395 字符）——Provider API $15/月（按量付费零加价·兼容 OpenAI/Anthropic 端点）+Teams $40/月（约35K次请求/月·团队共享额度池）·另新增 Enterprise 定制档·个人五档 GO $1/GOAT $10/Pro $20/Max 10× $100/Max 20× $200 价格/月Credits/三重限额/请求估算均不变 ④OpenDesign：Pro 档套餐模型可用名单扩大（原「暂不支持」的 GPT-6 Astra/Claude Opus 5.5/Claude Fable 5.1/Gemini 3.8 Flash 已全部解锁·12 款全可用）·页面新增团队版 $63/$105 每席/月与企业版·四档个人价格/首月折扣/年付价/月最高总额度 $120/$180/$480/$900 不变；其余 23 平台经核对无变化——智谱AI/z.ai/Kimi(四档¥49/99/199/699)/MiniMax(M2.5/M2.7 11.18 下线通知延续·首月5折已到期)/字节·方舟(文档 10.19 更新·16 款)/阿里·百炼/腾讯·Coding(售罄·GLM-5 移除延续)/联通云/移动云(¥7.9/¥39.9·MiniMax-M2.5)/优云智算(6 档 ¥49-999)/阶跃星辰(9 款·4 档)/快手StreamLake/Ollama(云模型 20 款)/OpenStarry(体验¥5/星序¥9.9/星创¥49.9)/MeituanCatPaw(免费)/AtomCode(Lite 限量 2,000 人/日·今日剩 1,906)/稳明光语纪(四档¥45/125/249/429)/蓝耘(三档¥49/149/469)/TaoToken/xKiro(API 107 款·价格/周额度不变)/WM AI/商汤SenseNova(积分 60,000/5h+600,000/周·7 款·Lite/Pro 未上线)
@@ -671,10 +671,10 @@ models:['Auto','GLM-5.4','GLM-5.3','GLM-5.3-Flash','Kimi-K3.1-Pro','Kimi-K3','Ki
   // ChatGPT - 第三方渠道售卖，非官方平台
   { platform:'ChatGPT', name:'Team', monthly:28.8, quarterly:null, yearly:null, firstMonth:null,
     models:['GPT-5.4','GPT-Image-2','GPT-5.3-Codex','GPT-5.2','Opus 4.5','Opus 5.5','Sonnet 4','Sonnet 4.5','GPT-6 Luna','GPT-6 Sol','DeepSeek V3.2','DeepSeek Chat V3.1','Aya Expanse 32B','Aya Vision 32B','Command A','Command A Plus','Command A Reasoning','Command A Translate','Command A Vision','Command R 0824','Command R Plus 0824','Command R7B 1224','North Mini Code','North Small Translate','Tiny Aya Earth','Tiny Aya Fire','Tiny Aya Global','Tiny Aya Water',], req5h:null, reqMonth:null, reqWeek:null, benefits:[],
-    note:'⚠️第三方渠道·质保半个月', link:'https://wzyp.cn/shop/mirageai' },
+    note:'⚠️第三方渠道·质保半个月', link:'https://wzyp.cn/shop/mirage' },
   { platform:'ChatGPT', name:'Plus', monthly:26.6, quarterly:null, yearly:null, firstMonth:null,
     models:['GPT-5.4','GPT-Image-2','GPT-5.3-Codex','GPT-5.2','Opus 4.5','Opus 5.5','Sonnet 4','Sonnet 4.5','GPT-6 Luna','GPT-6 Sol','DeepSeek V3.2','DeepSeek Chat V3.1','Aya Expanse 32B','Aya Vision 32B','Command A','Command A Plus','Command A Reasoning','Command A Translate','Command A Vision','Command R 0824','Command R Plus 0824','Command R7B 1224','North Mini Code','North Small Translate','Tiny Aya Earth','Tiny Aya Fire','Tiny Aya Global','Tiny Aya Water',], req5h:null, reqMonth:null, reqWeek:null, benefits:[],
-    note:'⚠️第三方渠道·无质保', link:'https://pay.ldxp.cn/shop/mirageai' },
+    note:'⚠️第三方渠道·无质保', link:'https://wzyp.cn/shop/mirage' },
 
   // Charm Hyper (hyper.charm.land) — Charmbracelet 出品的 AI 推理服务平台
   // 基于 Hypercredits 预付费体系，1 Hypercredit = 5¢，按模型实际 Token 消耗扣减
