@@ -18,7 +18,7 @@
 >
 - **Coding**（2026.12.01）（AtomCode Pro 档支持模型 5→7 款（新增 Smart-Speed/Lumen-Lite）·阶跃星辰新增 Step-5 旗舰（9→10 款）·智谱AI/z.ai/Kimi/阿里·百炼/Ollama/CommandCode/OpenCode Go/WM AI 官方页经核对无变化·MiniMax 页面仅渲染 0.9KB 无价格额度证据未改待复查）
 - **Token**（2026.12.01）（阿里·Token Plan 四档 39/79/139/312 与月限额 20,000/45,000/80,000/200,000 一致无变化·天翼云·Token 积分版 5 档 ¥29/89/199/399/699 与老套餐 5 档一致无变化·OpenCode Go 三档 $10/$40/每席$20 与决策/嵌入价表一致，模型额度表正文未渲染，第三方称 GLM-5.3 月额度 $500 官方页未核实）
-- **Video**（2026.11.30）（Vidu/腾讯混元/通义万相/OpenArt/快手可灵/海螺AI/即梦 官方页经核对无变化·抓取失败 pai.video/RunningHub）
+- **Video**（2026.12.01）（快手可灵/OpenArt 官方页价格、档位、额度经核对全部无变化（可灵权益表本轮未再出现 Kling 4.0 HDR 免费行，仅记录待复查，未删数据）·pai.video/RunningHub 抓取失败无证据·Vidu/腾讯混元/通义万相/海螺AI/即梦 未变化未改动）
 - **Image**（2026.11.30）（Midjourney/通义万相/堆友/OpenArt/Liblib AI 官方页经核对无变化·抓取失败 RunningHub）
 - **Audio**（2026.11.30）（Suno/Ace Studio/Udio 官方页经核对无变化·抓取失败 海螺AI）
 - 其他：中转站 2026.08.15（THINK-AI已下架·仅保留幻境MirageAI·幻境充值链接更新）·已下架归档 2026.08.19（新增无问芯穹/天翼云/百度千帆经典CodingPlan）·价格对比 2026.07.06 新增
