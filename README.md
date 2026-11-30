@@ -16,7 +16,7 @@
 
 > **更新日志**（每分类仅保留最新一条·完整历史见 git log）
 >
-- **Coding**（2026.11.30）（智谱AI/z.ai/Kimi/阶跃星辰/Ollama/AtomCode/WM AI 七平台内容指纹变化但逐项核对价格档位额度模型均无实质变化·无改动）
+- **Coding**（2026.12.01）（AtomCode Pro 档支持模型 5→7 款（新增 Smart-Speed/Lumen-Lite）·阶跃星辰新增 Step-5 旗舰（9→10 款）·智谱AI/z.ai/Kimi/阿里·百炼/Ollama/CommandCode/OpenCode Go/WM AI 官方页经核对无变化·MiniMax 页面仅渲染 0.9KB 无价格额度证据未改待复查）
 - **Token**（2026.11.30）（腾讯·Token/阿里·Token Plan/小米·MiMo/OpenCode Go/天翼云·Token/Alaya Code/TaoToken/超算互联网·Token（SCNet） 官方页经核对无变化）
 - **Video**（2026.11.30）（Vidu/腾讯混元/通义万相/OpenArt/快手可灵/海螺AI/即梦 官方页经核对无变化·抓取失败 pai.video/RunningHub）
 - **Image**（2026.11.30）（Midjourney/通义万相/堆友/OpenArt/Liblib AI 官方页经核对无变化·抓取失败 RunningHub）
