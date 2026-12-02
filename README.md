@@ -18,7 +18,7 @@
 >
 - **Coding**（2026.12.03）（智谱AI/z.ai/优云智算/阶跃星辰/Ollama/AtomCode/xKiro/CommandCode/OpenCode Go/WM AI/OpenDesign 官方页经核对价格与额度无变化·讯飞星辰登录墙仅「暂无已订阅套餐」无证据·OpenCode Go Gemini 4 Argon 5折已于11.30到期页面脚注未撤待复查）
 - **Token**（2026.12.03）（超算互联网·Token 模型成员替换：移除 DeepSeek-V4-Pro/DeepSeek-V4-Flash（已不在官方可用表），新增 DeepSeek-V4.1-Flash-1017/Kimi-K3.1-Pro，四档价格与 Credits 不变·阿里·Token Plan 四档 models 新增 Decision-Model（17→18 款）且 Decision-Model-Preview 标注即将下线，价格/月限额不变·腾讯·Token（价格积分与 18 款模型一致）/OpenCode Go（$10/$40/每席$20，模型三表仍未在正文）/天翼云·Token（5 档积分版与老套餐均一致）官方页经核对无变化）
-- **Video**（2026.12.01）（快手可灵/OpenArt 官方页价格、档位、额度经核对全部无变化（可灵权益表本轮未再出现 Kling 4.0 HDR 免费行，仅记录待复查，未删数据）·pai.video/RunningHub 抓取失败无证据·Vidu/腾讯混元/通义万相/海螺AI/即梦 未变化未改动）
+- **Video**（2026.12.03）（OpenArt 常价与额度经官方页核验无变化（Starter $14/Plus $34/Pro $56/Wonder $240，年付 10/20/22/27% 照旧），仅把已失效的黑五首期价与逐模型折扣从 note 删去·pai.video/RunningHub 抓取失败无证据·快手可灵/Vidu/腾讯混元/通义万相/海螺AI/即梦 未变化未改动）
 - **Image**（2026.12.01）（OpenArt 官方页经核对无变化（数字指纹与基线逐位一致，仅限时模型折扣文案变）·RunningHub 登录墙仅搜到线索无证据未改动）
 - **Audio**（2026.12.02）（Suno 官方页经核对无变化·抓取失败 Udio/Ace Studio/海螺AI）
 - 其他：中转站 2026.08.15（THINK-AI已下架·仅保留幻境MirageAI·幻境充值链接更新）·已下架归档 2026.08.19（新增无问芯穹/天翼云/百度千帆经典CodingPlan）·价格对比 2026.07.06 新增
