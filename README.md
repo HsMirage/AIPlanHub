@@ -16,7 +16,7 @@
 
 > **更新日志**（每分类仅保留最新一条·完整历史见 git log）
 >
-- **Coding**（2026.12.03）（智谱AI/z.ai/优云智算/阶跃星辰/Ollama/AtomCode/xKiro/CommandCode/OpenCode Go/WM AI/OpenDesign 官方页经核对价格与额度无变化·讯飞星辰登录墙仅「暂无已订阅套餐」无证据·OpenCode Go Gemini 4 Argon 5折已于11.30到期页面脚注未撤待复查）
+- **Coding**（2026.12.04）（Ollama 云模型 26→27 款新增 GLM-5.4（$1.40/$0.26/$4.40）·OpenDesign Coding Plan 四档补 MiniMax M4·xKiro 六档补 MiniMax M4（目录口径 113 款·82→113）·CommandCode 免费模型标注补 Beam 1.0 Contributor·智谱AI/z.ai 三档价格与积分额度、阿里·百炼 ¥200·6000/45000/90000、移动云 ¥7.9/¥39.9、优云智算六档 ¥49-999·300~6000 次、阶跃星辰 10 款、AtomCode 300/500/800、WM AI 五档 $6-120 官方页经核对无变化·MiniMax 页面仅渲染导航 0.9KB 渲染异常不删档待复查）
 - **Token**（2026.12.03）（超算互联网·Token 模型成员替换：移除 DeepSeek-V4-Pro/DeepSeek-V4-Flash（已不在官方可用表），新增 DeepSeek-V4.1-Flash-1017/Kimi-K3.1-Pro，四档价格与 Credits 不变·阿里·Token Plan 四档 models 新增 Decision-Model（17→18 款）且 Decision-Model-Preview 标注即将下线，价格/月限额不变·腾讯·Token（价格积分与 18 款模型一致）/OpenCode Go（$10/$40/每席$20，模型三表仍未在正文）/天翼云·Token（5 档积分版与老套餐均一致）官方页经核对无变化）
 - **Video**（2026.12.03）（OpenArt 常价与额度经官方页核验无变化（Starter $14/Plus $34/Pro $56/Wonder $240，年付 10/20/22/27% 照旧），仅把已失效的黑五首期价与逐模型折扣从 note 删去·pai.video/RunningHub 抓取失败无证据·快手可灵/Vidu/腾讯混元/通义万相/海螺AI/即梦 未变化未改动）
 - **Image**（2026.12.03）（OpenArt 常价 $14/$34/$56/$240 与积分未变，黑五首期价及逐模型折扣已撤出页面从 note 删去·Liblib AI 年付 ¥429/2199/7399/14999 与积分 700/4600/16300/32800 未变（月付 tab 未渲染、至尊 92K 滑杆档口径不一致，均不改）·RunningHub 登录墙仅搜到线索无证据·堆友 抓取失败无证据）
