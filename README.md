@@ -17,7 +17,7 @@
 > **更新日志**（每分类仅保留最新一条·完整历史见 git log）
 >
 - **Coding**（2026.12.06）（AtomCode 三档主推模型 Qwen3.8-27B→Qwen4-35B-A3B·CommandCode 五档新增免费模型 Tinsel Alpha·OpenCode Go 三档新增 GLM-5.4 与 MiniMax-M4·xKiro 六档新增 Gemini 4 Neon/Kimi K3.1 Pro/Ling 3.1 Flash 1019/Hy4 并把免费赠送额度改为 50M/200M/1B 每月·智谱AI/z.ai/阶跃星辰/Ollama 官方页经核对无变化）
-- **Token**（2026.12.05）（腾讯·Token 通用可用模型新增 MiniMax-M4 与 Step-5（18→20款·价格与积分不变）·补注 Kimi-K2.7-Code 2027.1.7 下线、Hy3 2026.12.30 下线·阿里·Token Plan 个人版模型表新增 GLM-5.4（四档39/79/139/312与月限额不变）·天翼云·Token 官方页价格/积分/模型逐项一致仅更新时间变动未改动）
+- **Token**（2026.12.06）（OpenCode Go 三档 $10/$40/每席$20·5h=月20%·周=50%·Decision/Embedding 价表与本地上轮记录一致，本轮仅 17,367→17,344 字符微调且价格指纹完全一致，无数据面改动（隐私表多出 GLM-5.4/MiniMax M4 但隐私表不是模型清单，官方模型表仍在链接页未取到，按证据不足不增删模型、不调额度）·其余 7 平台内容指纹未变未改动）
 - **Video**（2026.12.05）（即梦 创作页仅横幅(会员低至4.5折·积分超市1.2折·SeedAudio 1.5带参考0.15元/分钟起)无档位价格与积分未改动·watch复核维持★4·pai.video/RunningHub抓取失败无证据·其余6家官方页经核对无变化）
 - **Image**（2026.12.05）（Midjourney/通义万相/OpenArt/Liblib AI 官方页经核对无变化·抓取失败 RunningHub/堆友）
 - **Audio**（2026.12.05）（Suno/Ace Studio/Udio 官方页经核对无变化·抓取失败 海螺AI）
