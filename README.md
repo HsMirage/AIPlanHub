@@ -16,7 +16,7 @@
 
 > **更新日志**（每分类仅保留最新一条·完整历史见 git log）
 >
-- **Coding**（2026.12.06）（AtomCode 三档主推模型 Qwen3.8-27B→Qwen4-35B-A3B·CommandCode 五档新增免费模型 Tinsel Alpha·OpenCode Go 三档新增 GLM-5.4 与 MiniMax-M4·xKiro 六档新增 Gemini 4 Neon/Kimi K3.1 Pro/Ling 3.1 Flash 1019/Hy4 并把免费赠送额度改为 50M/200M/1B 每月·智谱AI/z.ai/阶跃星辰/Ollama 官方页经核对无变化）
+- **Coding**（2026.12.07）（OpenCode Go 三档新增限时免费 SubQ Savant 1.4 Free（目录 45→46 款）·智谱AI/z.ai/阶跃星辰三档价格积分未变·Ollama/AtomCode 无变化·讯飞星辰登录态空表无证据）
 - **Token**（2026.12.06）（OpenCode Go 三档 $10/$40/每席$20·5h=月20%·周=50%·Decision/Embedding 价表与本地上轮记录一致，本轮仅 17,367→17,344 字符微调且价格指纹完全一致，无数据面改动（隐私表多出 GLM-5.4/MiniMax M4 但隐私表不是模型清单，官方模型表仍在链接页未取到，按证据不足不增删模型、不调额度）·其余 7 平台内容指纹未变未改动）
 - **Video**（2026.12.06）（快手可灵 五档月付58/234/586/4049·灵感值660/3000/8000/57000·百灵感值单价6.97/6.20/5.83/5.65 与页内逐项一致，较上轮正文仅渲染差异，档位数值未改动·页内模型优惠区未再列 Kling 4.0 HDR 权益待复查·pai.video/RunningHub 抓取失败无证据·即梦/Vidu/海螺AI/腾讯混元/通义万相/OpenArt 官方页经核对无变化）
 - **Image**（2026.12.06）（Midjourney/通义万相/OpenArt/Liblib AI 官方页经核对无变化·抓取失败 RunningHub/堆友）
