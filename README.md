@@ -16,7 +16,7 @@
 
 > **更新日志**（每分类仅保留最新一条·完整历史见 git log）
 >
-- **Coding**（2026.12.07）（OpenCode Go 三档新增限时免费 SubQ Savant 1.4 Free（目录 45→46 款）·智谱AI/z.ai/阶跃星辰三档价格积分未变·Ollama/AtomCode 无变化·讯飞星辰登录态空表无证据）
+- **Coding**（2026.12.08）（Charm Hyper 九档补 GLM-5.4·xKiro 六档补 Qwen4 Max 且目录口径改 143 款/免费 43 款·CommandCode 五档补免费 SubQ Savant 1.4·OpenDesign 四档补 Hunyuan 4 Flash 与 Pro/Max 补 DS-V4.1-Flash-Eco·智谱AI/Ollama/AtomCode/OpenCode Go 经核对无变化）
 - **Token**（2026.12.07）（OpenCode Go 官方页文本变化仅在客户端兼容清单与隐私/保留期表（新增 GLM-5.4、MiniMax M4、SubQ Savant 1.4 Free 三行），三档 $10/$40/每席$20 与 5h=月20%·周=50%·Decision/Embedding 按 list price 均与本地一致；官方模型价/额度表仍在链接页未取到，按证据不足不增删模型不调额度·其余 7 平台内容指纹未变未改动）
 - **Video**（2026.12.07）（快手可灵/Vidu/即梦/腾讯混元/通义万相/OpenArt/海螺AI 官方页经核对无变化·抓取失败 pai.video/RunningHub）
 - **Image**（2026.12.07）（Liblib AI 官方页经核对无变化（六档年价/积分/存储/次年续费一致·标准版价格卡片仍缺渲染·分档单价口径与本地不符未改）·RunningHub 登录墙仅搜到线索无证据·堆友抓取失败无证据）
