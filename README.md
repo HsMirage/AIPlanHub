@@ -16,7 +16,7 @@
 
 > **更新日志**（每分类仅保留最新一条·完整历史见 git log）
 >
-- **Coding**（2026.12.08）（Charm Hyper 九档补 GLM-5.4·xKiro 六档补 Qwen4 Max 且目录口径改 143 款/免费 43 款·CommandCode 五档补免费 SubQ Savant 1.4·OpenDesign 四档补 Hunyuan 4 Flash 与 Pro/Max 补 DS-V4.1-Flash-Eco·智谱AI/Ollama/AtomCode/OpenCode Go 经核对无变化）
+- **Coding**（2026.12.09）（CommandCode 新增免费模型 Crux Alpha（五档 models+app.js 同步）·智谱AI/z.ai/阿里·百炼/阶跃星辰/Ollama/AtomCode/OpenDesign 官方页经核对无价格额度变化·讯飞星辰登录态套餐卡未渲染无证据）
 - **Token**（2026.12.08）（阿里·Token Plan 官方模型表新增 HappyWan（视频生成·个人版四档+用量包 models 19→20 款·四档 39/79/139/312 与月限额 20,000/45,000/80,000/200,000 及用量包 ¥100/20,000 Credits 不变）·OpenCode Go 官方页仅隐私表与客户端兼容清单措辞微调·三档 $10/$40/每席$20 与 5h=月20%·周=50% 及 Decision/Embedding 价表无变化未改动·其余 6 平台内容指纹未变）
 - **Video**（2026.12.08）（快手可灵五档月付58/234/586/4049与灵感值660/3000/8000/57000、百灵感值6.97/6.20/5.83/5.65经页面逐项核对一致未改动·OpenArt 四档价格与 credits 无变化仅模型折扣区改列 HappyWan 50% OFF(至12.21)已写入 note·pai.video 抓到官网首页无任何档位价格证据不足未改动·RunningHub 抓取失败仅有缓存应用页无证据）
 - **Image**（2026.12.08）（Liblib AI 价格/积分未变·note 增记 HappyWan 赠送高级5条/豪华10条·OpenArt 四档 $14/$34/$56/$240 与积分未变·Pro/Wonder note 增记 HappyWan 50% OFF 至12.21·RunningHub 登录墙无证据·堆友抓取失败无证据）
